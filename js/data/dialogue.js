@@ -139,7 +139,9 @@ const SCRIPTS = {
     if (G.flag('sq_parcels')) return G.sideReady('parcels') ? sqDone('parcels', [PAVEL('All three! Even the one from the lake? Bah, I thought the ice had it.')], [{ coins: 30 }, { give: 'wreath_hat' }], 15) : [PAVEL('Three parcels, lad. One off my sled in the square, one on the taiga trail, one out by the lake.')];
     return sqOffer('parcels', [PAVEL('Gingerbread folk have been crawling out of the taiga since the bakery closed. Marek the baker vanished in the first snow.'), PAVEL('Burnt sugar on the wind. That\'s never good.'), PAVEL('And since you are standing there: my delivery sled spilled three parcels the night the bells rang. One in the square, one on the taiga trail, one by the frozen lake. Bring them back and I will give you something nice.')]);
   } }],
+  villager_b: [MARTA('Bundle up, dear. The cold comes early this year, and it does not like to leave.'), MARTA('If you hear bells after dark, stay indoors. That is not the sleigh.')],
 
+  postman: [LARS('Got a letter for Santa? Drop it in the postbox. I clear it at dusk.'), LARS('Seal it well. Once it goes in my bag, there is no getting it back.')],
   merchant_talk: [
     IVO('Welcome, welcome! Everything in here has survived worse winters than you.'),
     { choice: [
